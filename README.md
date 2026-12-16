@@ -6,4 +6,4 @@ A collection of presentations based on research papers by other authors, prepare
 - Stochastic processes — [Simulation of Lévy Random Fields](presentations/SP2__IP_presentation.pdf)
 - Applied multivariate analysis — [A generalized Bayes framework for probabilistic clustering](presentations/AMA_IP_presentation.pdf)
 - Variational inference — [Gradient flows and discrete-time schemes: Variational inference via Wasserstein gradient flows](presentations/presentation_IP.pdf)
-- Extreme value theory — [Extreme Value Distributions for the Skew-Symmetric Family of Distributions](presentations/Lecture%20Iosif.pdf)
+- Extreme value theory — [Extreme Value Distributions for the Skew-Symmetric Family of Distributions](presentations/Lecture%20Iosif.pdf) (handwritten lecture).
